@@ -8,4 +8,4 @@ Compile and inspect the ABI with:
 solc --bin --abi contracts/LiteMultisig.sol
 ```
 
-The contract is self-contained and targets solc 0.8.20 or newer.
+The contract is self-contained and targets solc 0.8.20 or newer. Companion notes cover storage layout and deployment checks.
